@@ -1,40 +1,32 @@
-# 🤖 ia.doc
+# <img src="https://img.shields.io/badge/-%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80ia.doc%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-6a11cb?style=for-the-badge" alt="ia.doc" width="100%">
 
-**Documentación sobre agentes de IA, modelos de IA y chatbots**
+<p align="center"><strong>" Explicar qué son los agentes y los modelos de IA. "</strong></p>
 
-![Badge de agentes de IA que actúan](https://img.shields.io/badge/Agentes%20de%20IA-que%20act%C3%BAan-6a11cb?style=for-the-badge) ![Badge de modelos de IA que generan](https://img.shields.io/badge/Modelos%20de%20IA-que%20generan-2575fc?style=for-the-badge) ![Badge de chatbots que conversan](https://img.shields.io/badge/Chatbots-que%20conversan-2ea44f?style=for-the-badge) ![Badge de formato Markdown](https://img.shields.io/badge/Formato-Markdown-000000?style=for-the-badge)
+![Tema: Agentes de IA](https://img.shields.io/badge/tema-Agentes%20de%20IA-6a11cb?style=flat) ![Tema: Modelos de IA](https://img.shields.io/badge/tema-Modelos%20de%20IA-2575fc?style=flat) ![Alcance: definiciones](https://img.shields.io/badge/alcance-definiciones-f97316?style=flat)
 
----
-
-## 🧠 Agentes de IA
-
-Un **agente de IA** es un programa que usa un modelo de inteligencia artificial para **decidir y ejecutar acciones** con un objetivo, en lugar de solo responder texto.
-
-A diferencia de un chatbot, un agente puede:
-
-- Entender una meta.
-- Planificar los pasos para lograrla.
-- Usar herramientas (leer archivos, ejecutar comandos, consultar APIs o la web).
-- Revisar el resultado y corregir si algo falla.
-
-> **En resumen:** un chatbot conversa; un agente actúa.
+![Nivel: introductorio](https://img.shields.io/badge/nivel-introductorio-2ea44f?style=flat) ![Idioma: español](https://img.shields.io/badge/idioma-espa%C3%B1ol-e11d48?style=flat) ![Formato: Markdown](https://img.shields.io/badge/formato-Markdown-000000?style=flat&logo=markdown&logoColor=white)
 
 ---
 
-## 🧩 ¿Qué es un modelo de IA?
+## <img src="https://img.shields.io/badge/-%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80Agentes%20de%20IA%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-2575fc?style=for-the-badge" alt="Agentes de IA" width="100%">
 
-Un **modelo de IA** es la parte de un sistema que ha aprendido **patrones** a partir de muchos ejemplos y, con esa experiencia, produce respuestas o contenido probable. Es como un cocinero que ha probado miles de recetas: no sigue una lista fija, sino que reconoce qué combinaciones suelen funcionar y las adapta a lo que le piden.
+Un **agente de IA** es un sistema que usa uno o más modelos de IA para perseguir un objetivo con cierto grado de autonomía. Para lograrlo, repite un ciclo:
 
-> Cuando le hacemos una pregunta o le damos una indicación, el modelo no busca una respuesta guardada: **genera una propuesta** a partir de lo que ha visto antes. Por eso puede responder de formas distintas ante preguntas parecidas, y por eso conviene revisar lo que produce.
+- Observa el contexto.
+- Decide el siguiente paso.
+- Ejecuta una acción, normalmente mediante herramientas como archivos, comandos, APIs o la web.
+- Revisa el resultado para corregir o continuar.
 
-Por sí solo, un **modelo de IA** no ejecuta acciones: solo produce respuestas o contenido. Un **agente de IA** usa un modelo de IA para decidir y actuar, es decir, el modelo le ayuda a elegir el siguiente paso, pero es el agente quien lleva a cabo las acciones.
+El modelo aporta la capacidad de decidir; el agente aporta el bucle, las herramientas, el estado y las reglas que convierten esas decisiones en acciones. Planificar los pasos es una capacidad frecuente, pero no obligatoria: hay agentes que actúan de forma más reactiva.
+
+Un agente también puede conversar con el usuario; la conversación no es lo que lo define, sino la búsqueda de un objetivo mediante acciones.
 
 ---
 
-## 📊 Comparación final
+## <img src="https://img.shields.io/badge/-%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80Modelos%20de%20IA%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80%E2%A0%80-0f766e?style=for-the-badge" alt="Modelos de IA" width="100%">
 
-| Concepto | Qué hace | Relación con los demás |
-| --- | --- | --- |
-| **Agente de IA** | Usa un modelo de IA para decidir y ejecutar acciones con un objetivo: entiende una meta, planifica pasos, usa herramientas y revisa el resultado. | Se apoya en un modelo de IA y actúa; a diferencia de un chatbot, no solo conversa. |
-| **Chatbot** | Conversa mediante respuestas de texto. | Su función es conversar; el agente, en cambio, actúa. |
-| **Modelo de IA** | Aprende patrones de muchos ejemplos y produce respuestas o contenido probable; no busca una respuesta guardada. | Por sí solo no ejecuta acciones; el agente lo usa para decidir y elegir el siguiente paso. |
+Un **modelo de IA** es un componente que se entrena con datos para reconocer patrones y, a partir de lo aprendido, produce predicciones, clasificaciones o contenido. En el caso de los modelos generativos, como los modelos de lenguaje (LLM), su salida son respuestas o texto probable; no consultan una base de respuestas guardadas, aunque pueden reproducir contenido visto durante el entrenamiento y, por eso, conviene revisar lo que producen.
+
+El aprendizaje ocurre durante el entrenamiento, no cuando el modelo responde. Por sí solo, un modelo no ejecuta acciones ni tiene herramientas: solo genera una salida. Un agente lo utiliza como componente para decidir el siguiente paso y es el agente quien lleva a cabo las acciones.
+
+Conviene distinguir entre **modelo de IA**, término general que abarca visión, clasificación, predicción y generación, y **modelo de lenguaje**, que es el tipo que suele usarse en chatbots y agentes conversacionales.
