@@ -79,7 +79,7 @@ Solo se permite el `<img>` de banners H1/H2, el `<p align="center"><img ...></p>
 
 ### Iconos
 
-Los iconos son emojis Unicode permitidos solo como prefijo único en H3 y en el subtítulo `Palabras clave`; no se usan en H1, H2, H4, listas, párrafos, tablas, citas, código ni resto del contenido.
+Los iconos son emojis Unicode permitidos solo como prefijo único en H3, en el subtítulo `Palabras clave` y al inicio de las alertas con icono descritas más abajo; no se usan en H1, H2, H4, listas, párrafos, tablas, citas normales, código ni resto del contenido.
 
 - El subtítulo lleva un icono de cuaderno; en H3 son opcionales, máximo uno por encabezado.
 - Deben ser semánticos, selectivos, coherentes con el mismo concepto en todo el documento y comprensibles sin el icono. Escribir el emoji directamente separado por un espacio; preferir emojis estándar y no usar imágenes.
@@ -88,7 +88,8 @@ Los iconos son emojis Unicode permitidos solo como prefijo único en H3 y en el 
 
 - **Formato:** usar Markdown estándar: listas para pasos o elementos, tablas solo para información comparativa, enlaces con texto descriptivo y bloques de código con cercas y lenguaje cuando corresponda. En definiciones o aclaraciones, destacar en **negrita** las palabras o temas clave sin abusar del énfasis.
 - **Consistencia:** organizar cada H2 alrededor de un tema identificable y subordinar H3/H4 a su encabezado; evitar secciones vacías, encabezados innecesarios o párrafos excesivamente largos. Mantener títulos breves y descriptivos, sin mayúsculas completas salvo que se requieran, una línea en blanco tras cada encabezado y una presentación uniforme sin decoración innecesaria.
-- **Alertas y listas:** usar alertas de GitHub con moderación: `> [!NOTE]` para aclaraciones, `> [!TIP]` para consejos, `> [!IMPORTANT]` para ideas clave y `> [!WARNING]` para riesgos. Incluir una frase breve en **negrita** al inicio cuando aporte claridad; no usar alertas como decoración ni repetir contenido. Usar listas de tareas (`- [ ]`) para pasos verificables.
+- **Alertas con icono:** usar citas (`>`) con moderación y sin la sintaxis `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]` ni `[!WARNING]`; el tipo se indica con un icono al inicio: `> 📒 **Frase breve:** ...` para notas o aclaraciones, `> 💡 **Frase breve:** ...` para consejos o ideas, `> ❗ **Frase breve:** ...` para ideas clave o importantes y `> ⚠️ **Frase breve:** ...` para riesgos o advertencias. Incluir una frase breve en **negrita** al inicio cuando aporte claridad; no usar alertas como decoración ni repetir contenido.
+- **Listas:** usar listas para pasos o elementos y listas de tareas (`- [ ]`) para pasos verificables.
 
 ### Validación
 
