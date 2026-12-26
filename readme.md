@@ -2,8 +2,6 @@
 
 <p align="center"><img src="https://img.shields.io/badge/-%22%20Explicar%20qu%C3%A9%20son%20los%20agentes%20y%20los%20modelos%20de%20IA.%20%22-5b4b8a?style=for-the-badge" alt="&quot; Explicar qué son los agentes y los modelos de IA. &quot;"></p>
 
----
-
 <p align="center"><strong>📒 Palabras clave</strong></p>
 
 <p align="center"><img src="https://img.shields.io/badge/-Agentes%20de%20IA-2575fc?style=flat" alt="Agentes de IA"> <img src="https://img.shields.io/badge/-Modelos%20de%20IA-0f766e?style=flat" alt="Modelos de IA"> <img src="https://img.shields.io/badge/-LLM-6a11cb?style=flat" alt="LLM"> <img src="https://img.shields.io/badge/-Autonom%C3%ADa-b45309?style=flat" alt="Autonomía"> <img src="https://img.shields.io/badge/-Entrenamiento-be123c?style=flat" alt="Entrenamiento"> <img src="https://img.shields.io/badge/-Herramientas-4338ca?style=flat" alt="Herramientas"> <img src="https://img.shields.io/badge/-Tokens-7c3aed?style=flat" alt="Tokens"> <img src="https://img.shields.io/badge/-Ventana%20de%20contexto-0369a1?style=flat" alt="Ventana de contexto"> <img src="https://img.shields.io/badge/-Par%C3%A1metros-c2410c?style=flat" alt="Parámetros"> <img src="https://img.shields.io/badge/-Cuantizaci%C3%B3n-4d7c0f?style=flat" alt="Cuantización"></p>
@@ -34,3 +32,5 @@ El aprendizaje ocurre en el **entrenamiento**, no cuando el modelo responde. Por
 | **Cuantización** | Técnica que reduce la precisión numérica con la que se almacenan los parámetros y se hacen los cálculos del modelo para usar menos memoria y cómputo, a cambio de una posible pérdida de calidad. |
 
 > 💡 **Regla práctica:** si un sistema solo produce una salida, es un **modelo**; si además persigue un objetivo en un ciclo con herramientas, es un **agente**.
+
+---

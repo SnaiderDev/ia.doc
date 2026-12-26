@@ -27,7 +27,7 @@ Estas reglas son obligatorias para todo documento `.md`, nuevo o existente. Al e
 
 ### Cabecera, frase y separadores
 
-- **Orden de cabecera:** H1, insignia de frase de objetivo, `---`, subtítulo centrado `Palabras clave`, seis insignias de palabras clave juntas en un grupo centrado y `---` antes del primer H2. No colocar otros elementos en la cabecera.
+- **Orden de cabecera:** H1, insignia de frase de objetivo, subtítulo centrado `Palabras clave`, diez insignias de palabras clave juntas en un grupo centrado, `---`, contenido del documento, `---`. No colocar otros elementos en la cabecera. Las palabras clave se extraen del contenido final del documento.
 - **Frase de objetivo:** máximo 12 palabras, resume el propósito del documento y va entre comillas dobles con un espacio interior a cada lado. Usar `<p align="center"><img src="https://img.shields.io/badge/-%22%20Frase%20de%20objetivo.%20%22-color?style=for-the-badge" alt="&quot; Frase de objetivo. &quot;"></p>` con etiqueta vacía, `for-the-badge`, una tonalidad menos llamativa de la familia del H1 con contraste para texto blanco y sin `width="100%"`. Ejemplos: H1 `6a11cb` → frase `5b4b8a`; H1 `111827` → frase `334155`.
 - **Separadores:** usar `---` entre la frase y el subtítulo, después de las palabras clave antes del primer H2 y entre cada par de H2 consecutivos, siempre rodeado de líneas en blanco. No usar separadores dentro de H3/H4, dentro de una misma sección ni consecutivos; los `---` del frontmatter YAML no son separadores.
 
@@ -40,11 +40,13 @@ Los colores y el relleno Braille se definen en **Banners y palabras clave**:
 
 <p align="center"><img src="https://img.shields.io/badge/-%22%20Frase%20de%20objetivo.%20%22-color?style=for-the-badge" alt="&quot; Frase de objetivo. &quot;"></p>
 
----
-
 <p align="center"><strong>📒 Palabras clave</strong></p>
 
-<p align="center"><img src="https://img.shields.io/badge/-Clave%201-color?style=flat" alt="Clave 1"> <img src="https://img.shields.io/badge/-Clave%202-color?style=flat" alt="Clave 2"> <img src="https://img.shields.io/badge/-Clave%203-color?style=flat" alt="Clave 3"> <img src="https://img.shields.io/badge/-Clave%204-color?style=flat" alt="Clave 4"> <img src="https://img.shields.io/badge/-Clave%205-color?style=flat" alt="Clave 5"> <img src="https://img.shields.io/badge/-Clave%206-color?style=flat" alt="Clave 6"></p>
+<p align="center"><img src="https://img.shields.io/badge/-Clave%201-color?style=flat" alt="Clave 1"> <img src="https://img.shields.io/badge/-Clave%202-color?style=flat" alt="Clave 2"> <img src="https://img.shields.io/badge/-Clave%203-color?style=flat" alt="Clave 3"> <img src="https://img.shields.io/badge/-Clave%204-color?style=flat" alt="Clave 4"> <img src="https://img.shields.io/badge/-Clave%205-color?style=flat" alt="Clave 5"> <img src="https://img.shields.io/badge/-Clave%206-color?style=flat" alt="Clave 6"> <img src="https://img.shields.io/badge/-Clave%207-color?style=flat" alt="Clave 7"> <img src="https://img.shields.io/badge/-Clave%208-color?style=flat" alt="Clave 8"> <img src="https://img.shields.io/badge/-Clave%209-color?style=flat" alt="Clave 9"> <img src="https://img.shields.io/badge/-Clave%2010-color?style=flat" alt="Clave 10"></p>
+
+---
+
+[contenido del documento]
 
 ---
 
@@ -59,19 +61,19 @@ Los colores y el relleno Braille se definen en **Banners y palabras clave**:
 
 - **Sintaxis:** dentro del encabezado usar `<img src="https://img.shields.io/badge/-Texto-color?style=for-the-badge" alt="Texto" width="100%">`, con etiqueta vacía (`/badge/-Texto-color`), `width="100%"`, sin `height`, `alt` idéntico al título y sin emojis.
 - **Altura y codificación:** rellenar el mensaje con espacios Braille en blanco (`U+2800`, codificados como `%E2%A0%80`) a ambos lados del título. Los H2 usan 24 repeticiones por lado; el H1 usa menos (12 como máximo u 8 en títulos largos) para que su altura sea claramente mayor que la de todos los H2. Codificar espacios (`%20`), comillas (`%22`), tildes (`á` → `%C3%A1`), eñes (`ñ` → `%C3%B1`) y demás caracteres especiales.
-- **Color y logos:** usar colores variados con contraste suficiente para texto blanco; dos H2 consecutivos no repiten color. Paleta de referencia: `6a11cb`, `2575fc`, `0f766e`, `b45309`, `be123c`, `4338ca`. Añadir `logo` y `logoColor` solo si el icono es representativo y legible.
+- **Color y logos:** usar colores variados con contraste suficiente para texto blanco; dos H2 consecutivos no repiten color. Añadir `logo` y `logoColor` solo si el icono es representativo y legible.
 
 ### Palabras clave
 
-Tras el subtítulo centrado `Palabras clave` mostrar exactamente seis insignias juntas en un único grupo centrado.
+Tras el subtítulo centrado `Palabras clave` mostrar exactamente diez insignias juntas en un único grupo centrado.
 
-- El grupo usa `<p align="center">` con seis `<img src="https://img.shields.io/badge/-Palabra-color?style=flat" alt="Palabra">` separados por un espacio, etiqueta vacía y estilo `flat`.
+- El grupo usa `<p align="center">` con diez `<img src="https://img.shields.io/badge/-Palabra-color?style=flat" alt="Palabra">` separados por un espacio, etiqueta vacía y estilo `flat`.
 - Cada insignia contiene una palabra o expresión breve (idealmente de una a tres palabras) relevante para comprender el documento; el `alt` coincide con el término, la paleta es coherente y `logo`/`logoColor` es opcional.
 - Agrupar las palabras clave por tema o afinidad. No usar decoración, repetición, metadatos sin valor de comprensión ni otras insignias en la cabecera o el cuerpo.
 
 ### HTML permitido
 
-Solo se permite el `<img>` de banners H1/H2, el `<p align="center"><img ...></p>` de la frase, el `<p align="center"><strong>...</strong></p>` del subtítulo y el `<p align="center">...</p>` con las seis `<img>` de palabras clave. No usar estilos en línea ni otras etiquetas o atributos. Los banners y la insignia de frase no cuentan como las seis insignias de palabras clave.
+Solo se permite el `<img>` de banners H1/H2, el `<p align="center"><img ...></p>` de la frase, el `<p align="center"><strong>...</strong></p>` del subtítulo y el `<p align="center">...</p>` con las diez `<img>` de palabras clave. No usar estilos en línea ni otras etiquetas o atributos. Los banners y la insignia de frase no cuentan como las diez insignias de palabras clave.
 
 ---
 
